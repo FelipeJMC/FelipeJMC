@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://fjmc.cl">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/logo-fjmc-dark.svg">
+      <img src="docs/logo-fjmc-light.svg" alt="FJMC" width="220">
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">Hi, I'm Felipe 👋</h1>
 
 <p align="center">
